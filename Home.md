@@ -38,6 +38,9 @@ sudo apt-get install -y python3-pip python3.8-dev rsync libguestfs-tools expat c
 # install DTC
 sudo apt-get install -y device-tree-compiler
 
+# install autoconf
+sudo apt-get install -y autoconf
+
 # install verilator
 git clone http://git.veripool.org/git/verilator
 cd verilator
