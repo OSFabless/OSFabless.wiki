@@ -9,6 +9,9 @@ https://chipyard.readthedocs.io/en/latest/
 
 #### Tutorial (Ubuntu-20.04)
 
+if you got error, check below link.  
+https://chipyard.readthedocs.io/en/latest/Chipyard-Basics/Initial-Repo-Setup.html#initial-repository-setup
+
 ```
 #!/bin/bash
 
