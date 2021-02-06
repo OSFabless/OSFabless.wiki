@@ -15,6 +15,9 @@ https://chipyard.readthedocs.io/en/latest/Chipyard-Basics/Initial-Repo-Setup.htm
 ```
 #!/bin/bash
 
+sudo apt-get update
+sudo apt-get upgrade
+
 set -ex
 
 sudo apt-get install -y build-essential bison flex
