@@ -1,5 +1,6 @@
 # Chisel Bootcamp
-It is easy to get started with the description of scala along with chisel
+It is easy to get started with the description of scala along with a chisel
+Available online without some environment
 
 https://mybinder.org/v2/gh/freechipsproject/chisel-bootcamp/master
 
