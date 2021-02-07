@@ -22,6 +22,7 @@ sudo apt upgrade -y
 # install prerequisites
 sudo apt install -y git make autoconf g++
 sudo apt install libglib2.0-dev
+sudo apt install libpixman-1-dev
 
 set -ex
 
