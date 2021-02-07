@@ -21,7 +21,8 @@ sudo apt upgrade -y
 
 # install prerequisites
 sudo apt install -y git make autoconf g++
- 
+sudo apt install libglib2.0-dev
+
 set -ex
 
 sudo apt install -y build-essential bison flex
