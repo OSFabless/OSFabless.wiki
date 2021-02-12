@@ -53,7 +53,9 @@ autoconf && ./configure && make -j$(nproc) && sudo make install
 ------
 ```
 git clone https://github.com/OSFabless/OSFabless.git
-cd OSFabless/chipyard
+cd OSFabless
+git submodule update --init chipyard
+cd chipyard
 ./scripts/init-submodules-no-riscv-tools.sh
 ```
 ------
